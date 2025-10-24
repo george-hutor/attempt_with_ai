@@ -30,8 +30,8 @@ app = FastAPI()
 # IMPORTANT: Set this environment variable in Vercel to the same webhook secret
 # you use when registering agents in Agent Arena
 WEBHOOK_SECRET = os.getenv("WEBHOOK_SECRET", "")
-OAUTH_CLIENT_ID = "5fdd2be4e5eac4f33d3185a9f0759f30"
-OAUTH_CLIENT_SECRET = "4ff15753f405fbc7"
+OAUTH_CLIENT_ID = "a107e84b90c8e1a134d9f5fb40c92094"
+OAUTH_CLIENT_SECRET = "2f08e930d88ed2f4"
 OAUTH_TOKEN_URL = "https://stage.upwork.com/api/v3/oauth2/token"
 API_BASE_URL = os.getenv("API_BASE_URL", "https://stage.upwork.com/api/v3/aap/api")
 MAX_TIMESTAMP_AGE_MS = 2 * 60 * 1000  # 2 minutes
